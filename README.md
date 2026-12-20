@@ -1,5 +1,7 @@
 # Nova Store - Serverless Ecommerce Project
 
+![Architecture](architecture.png.jpeg)
+
 AWS Serverless Ecommerce website built using Terraform.
 
 ## AWS Services Used
